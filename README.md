@@ -66,6 +66,8 @@ I build full-stack web, mobile, and desktop software from end to end—pairing c
         <li>Firefox browser extensions</li>
         <li>Game tool development</li>
         <li>Cloud-native tooling</li>
+        <li>Local LLM experimentation &amp; self-hosted inference</li>
+        <li>Applied AI development (LLM integration, agents &amp; evaluation)</li>
       </ul>
     </td>
   </tr>
@@ -73,16 +75,16 @@ I build full-stack web, mobile, and desktop software from end to end—pairing c
 
 ## Open-Source Projects
 
-### [Native Sound](https://github.com/PrithviPathania/Native-Sound)
+### <img src="https://raw.githubusercontent.com/PrithviPathania/Native-Sound/main/CODE/assets/native-sound-logo-outlined.svg" alt="Native Sound Logo" width="26" height="26" align="absmiddle" /> [Native Sound](https://github.com/PrithviPathania/Native-Sound)
 
-A dark-themed, offline music player built with React Native and Expo. You import MP3s from your device, organize a local library, and play them with no ads and no internet connection.
+A dark-themed, open-source, cross-platform music player built with React Native and Expo for completely offline MP3 listening—no accounts, ads, streaming walls, or cloud clutter. Give your own tracks a clean local home with full-app theming, queue management, SQLite persistence, and background audio. App Store and Google Play releases are on the way, along with a public website coming soon.
 
-- Import MP3s through the device file picker, with metadata extracted into the library
-- Like/unlike tracks, with a dedicated Liked Songs page
-- Full player and mini player with seek, volume, shuffle, and repeat (off / all / one)
-- Background playback that continues across screens and when the screen is locked
-- Library, likes, and playback state persist across app restarts (local SQLite database)
-- Unit tests with Vitest
+- Import MP3s from the device file picker with automatic metadata extraction, delete tracks, and pull-to-refresh the library
+- Switch across 7 global themes with bundled typography (`Inter`, `Junge-Regular`, `Cinzel`, `Special Elite`, `IM Fell English`, `Pirata One`, `Syne`) applied to every screen
+- Manage the Up Next playback queue with drag-to-reorder and swipe-left-to-remove gestures inside the player modal
+- Like/unlike tracks with a dedicated Liked Songs page, full player and mini player with seek, volume, shuffle, and repeat (off / all / one)
+- Background and cross-screen playback; library, likes, selected theme, and playback state persist across restarts via local SQLite (`expo-sqlite`)
+- Automated tests with Vitest (React Testing Library & jsdom) and a `license:check` script; original code licensed under MIT
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-0057B8?style=for-the-badge&logo=typescript&logoColor=FFFFFF" alt="TypeScript" />
@@ -92,20 +94,21 @@ A dark-themed, offline music player built with React Native and Expo. You import
   <img src="https://img.shields.io/badge/Vitest-1A348F?style=for-the-badge&logo=vitest&logoColor=FFFFFF" alt="Vitest" />
 </p>
 
-### [OSPR (On Screen Pen Ruler)](https://github.com/PrithviPathania/ospr)
+### <img src="https://raw.githubusercontent.com/PrithviPathania/ospr/main/ospr/assets/OSPR%20LOGO.svg" alt="OSPR Logo" width="26" height="26" align="absmiddle" /> [OSPR (On Screen Pen Ruler)](https://github.com/PrithviPathania/ospr)
 
-A minimal, offline desktop screen-drawing and pixel-measurement overlay built with PySide6 and pynput. It puts a click-through transparent canvas over the whole virtual desktop, with a draggable floating toolbar for quick annotations and measurements.
+An open-source, cross-platform desktop app built in Python (`PySide6-Essentials` and `pynput`) for drawing and measuring right over your screen—built to keep UI and graphic design aligned when rulers aren't easy to reach. It pairs a click-through canvas across your full display setup with a draggable floating toolbar for quick notes, 45° straight lines, full-screen crosshairs, and sharp physical-pixel measurements on HiDPI screens. Prebuilt releases are still in development, and the public website is live at [ospr-web.vercel.app](https://ospr-web.vercel.app/).
 
-- Freehand drawing, plus 45°-snapped straight lines with `Shift`
-- Physical-pixel ruler with a live HUD showing length and distance to screen edges
-- Full-screen crosshair guides and a radius-based eraser
-- Command-pattern undo/redo and Clear All
-- Global hotkeys (`F1`–`F4`) via pynput; only those four keys are handled
-- Headless and Qt integration tests with pytest; licensed GPL-3.0
+- Freehand drawing, 45°-snapped straight lines (`Shift`), and axis-aligned physical-pixel rulers with a live HUD (`logical px × devicePixelRatio`), each resizable (`1`–`100 px`) via right-click slider, scroll, or `Alt + Right-Click` drag
+- Single-display full-screen crosshairs (no bleed across multi-monitor seams) with `Ctrl + Scroll` width scaling (`2 px`–`3600 px`) and a live `0`–`100%` opacity slider
+- Whole-stroke eraser and swept partial-stroke section eraser (resizable `2`–`200 px`), paired with button-only command-pattern Undo/Redo and Clear All
+- Global hotkeys (`F1`–`F8`) via `pynput` for tool toggles, Clear All (`F3`), and non-destructive Hide All / per-category visibility toggles (`F5`–`F8`); all other keys are ignored
+- Draggable always-on-top floating toolbar with click-through Standby mode and native Windows click-through (`user32.dll`), plus macOS and Linux X11 support
+- Headless and Qt integration tests with pytest and GitHub Actions CI, offline security review (`SECURITY_REVIEW.md`), and GPL-3.0 license
+- Open-source public website and docs portal at [ospr-web.vercel.app](https://ospr-web.vercel.app/) ([ospr-web](https://github.com/PrithviPathania/ospr-web), built with Next.js, TypeScript, Tailwind CSS, and shadcn/ui) covering downloads, docs, support FAQs, security, privacy, and feature screenshots
 
 <p>
   <img src="https://img.shields.io/badge/Python-0057B8?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Python" />
-  <img src="https://img.shields.io/badge/PySide6-1A348F?style=for-the-badge&logo=qt&logoColor=FFFFFF" alt="PySide6" />
+  <img src="https://img.shields.io/badge/PySide6--Essentials-1A348F?style=for-the-badge&logo=qt&logoColor=FFFFFF" alt="PySide6-Essentials" />
   <img src="https://img.shields.io/badge/pynput-5A0B27?style=for-the-badge&logoColor=FFFFFF" alt="pynput" />
   <img src="https://img.shields.io/badge/pytest-0057B8?style=for-the-badge&logo=pytest&logoColor=FFFFFF" alt="pytest" />
 </p>
