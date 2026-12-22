@@ -80,7 +80,7 @@ I build full-stack web, mobile, and desktop software from end to end—pairing c
 A dark-themed, open-source, cross-platform music player built with React Native and Expo for completely offline MP3 listening—no accounts, ads, streaming walls, or cloud clutter. Give your own tracks a clean local home with full-app theming, queue management, SQLite persistence, and background audio. App Store and Google Play releases are on the way, along with a public website coming soon.
 
 - Import MP3s from the device file picker with automatic metadata extraction, delete tracks, and pull-to-refresh the library
-- Switch across 7 global themes with bundled typography (`Inter`, `Junge-Regular`, `Cinzel`, `Special Elite`, `IM Fell English`, `Pirata One`, `Syne`) applied to every screen
+- Switch across 7 global themes with separate colors & bundled fonts applied to every screen
 - Manage the Up Next playback queue with drag-to-reorder and swipe-left-to-remove gestures inside the player modal
 - Like/unlike tracks with a dedicated Liked Songs page, full player and mini player with seek, volume, shuffle, and repeat (off / all / one)
 - Background and cross-screen playback; library, likes, selected theme, and playback state persist across restarts via local SQLite (`expo-sqlite`)
